@@ -1,0 +1,47 @@
+# Qt generated files
+*.pro.user
+*.pro.user.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile*
+build-*/
+debug/
+release/
+*.pdb
+*.dll
+*.exe
+
+# C++ build files
+*.o
+*.obj
+*.out
+*.app
+*.hex
+*.bin
+*.elf
+
+# STM32 project files
+*.uvprojx
+*.uvoptx
+*.uvguix.*
+RTE/
+DebugConfig/
+*.scvd
+*.jlink
+*.d
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
